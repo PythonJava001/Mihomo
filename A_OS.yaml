@@ -1,5 +1,4 @@
 payload:
-  - DOMAIN-SUFFIX,gateway.icloud.com.cn
   - DOMAIN-SUFFIX,bilibili.tv
   - DOMAIN-SUFFIX,biliintl.com
   - DOMAIN-SUFFIX,binance.com
@@ -20,7 +19,6 @@ payload:
   - DOMAIN-SUFFIX,googleapis.com
   - DOMAIN-SUFFIX,googleusercontent.com
   - DOMAIN-SUFFIX,googlevideo.com
-  - DOMAIN-SUFFIX,gstatic.cn
   - DOMAIN-SUFFIX,gstatic.com
   - DOMAIN-SUFFIX,imo.com
   - DOMAIN-SUFFIX,imo.im
